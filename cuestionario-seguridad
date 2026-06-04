@@ -1,0 +1,38 @@
+app.py
+
+puntos = 0
+
+
+print("Cuestionario de ciberseguridad")
+
+
+preguntas = [
+    "1. ¿Usas contraseñas diferentes en cada cuenta? ",
+    "2. ¿Tienes verificación en 2 pasos? ",
+    "3. ¿Revisas permisos antes de instalar apps? ",
+    "4. ¿Cuidas la privacidad en redes sociales? ",
+    "5. ¿Haces copias de seguridad (respaldos)? ",
+    "6. ¿Cambias tus contraseñas cada cierto tiempo? ",
+    "7. ¿Evitas WiFi público para cosas importantes? ",
+    "8. ¿Mantienes tu celular o compu actualizado? ",
+    "9. ¿Evitas compartir datos personales en sitios raros? ",
+    "10. ¿Usas antivirus o protección? "]
+
+
+for p in preguntas:
+    r = input(p + "(si/no): ").lower()
+    if r == "si":
+        puntos += 1
+
+
+print("\nResultado:")
+
+
+if puntos >= 9:
+    print("Excelente colega 👌, cuidas muy bien tu seguridad :)")
+elif puntos >= 7:
+    print("Vas bien colega 👍, pero puedes mejorar algunosaspectos :/")
+else:
+    print(" OYE COLEGA¡¡, cuida más tu seguridad colega :( ❌")
+
+
